@@ -4,12 +4,6 @@ A discrete analog circuit that implements 16-QAM modulation, done for the
 **Communication Theory and Systems 2** course, aimed at Wireless Body Area
 Network (WBAN) applications.
 
-## Team
-
-- Swathy Krishna Sajeev (B210055EC)
-- T K Sreevatsa Murthy (B210656EC)
-- Thondepu Moushmi (B210745EC)
-
 ## About the Project
 
 Instead of building 16-QAM from four separate QPSK circuits like the
